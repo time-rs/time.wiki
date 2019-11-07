@@ -1,1 +1,1 @@
-Welcome to the time wiki!
+Some pages are hosted on the wiki, rather than in time's documentation on docs.rs, to ensure that any errors can be fixed without necessitating a crates.io release. The list of pages is available on the sidebar.
