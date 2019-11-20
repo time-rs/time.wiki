@@ -12,7 +12,8 @@ This list is by no means exhaustive. Additional items that are not in scope will
 Explicitly in scope, but not yet implemented include the following:
 
 - Full timezone support, relying on tzdb.
-- `Period` type, which would be useable with a zoned `DateTime`. While this would expose a similar (if not identical) API to `Duration`, the advantage is that it could take into account leap seconds, DST, etc. As such, a `Period` would not be directly convertable to a `Duration` - one minute could be either 59, 60, or 61 seconds.
+- `Period` type, which would be usable with a zoned `DateTime`. While this would expose a similar (if not identical) API to `Duration`, the advantage is that it could take into account leap seconds, DST, etc. As such, a `Period` would not be directly convertible to a `Duration` - one minute could be either 59, 60, or 61 seconds.
+- Full locale support, which would amount to altering the formatting of combination specifiers. This could either be in addition to language support or in place of. In the latter situation, it would be a breaking change requiring a major version bump.
 
 ## Strategy
 
@@ -22,6 +23,6 @@ Some types (like `Sign`) were helpful to implement generically, simplifying arit
 
 ## Future plans
 
-If all necessary reviews go well, my intent is to release time v0.2 shortly after the release of rust 1.40. This will allow the use of the `#[non_exhaustive]` attribute in a few places, guaranteeing that users don't use the hidden-in-documentation `__nonexhaustive` variants/fields.
+If all necessary reviews go well, my intent is to release time v0.2 shortly after the release of rust 1.40.
 
 For post-v0.2 features, eventually I'd like to support tzdb, including automatic time zone shifts for DST and native leap second support. I'd also like to be able to have `5.seconds()` be able to return either a `time::Duration` _or_ `std::time::Duration`, but the compiler is currently unable to infer the return type and choose the appropriate trait to use.
