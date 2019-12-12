@@ -38,8 +38,8 @@ Note that when parsing the the century and/or the last two digits of the year, t
 |---------------------------------|---------------------------------------|
 | `%z`                            | UTC offset (sign, hours, and minutes) |
 
-## `DateTime`
-See `Date` and `Time`. `DateTime` requires both to be valid.
+## `PrimitiveDateTime`
+See `Date` and `Time`. `PrimitiveDateTime` requires both to be valid.
 
 ## `OffsetDateTime`
 See `UtcOffset`, `Date` and `Time`. `OffsetDateTime` requires all to be valid.
