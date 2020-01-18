@@ -21,6 +21,4 @@ Some types (like `Sign`) were helpful to implement generically, simplifying arit
 
 ## Future plans
 
-If all necessary reviews go well, my intent is to release time v0.2 shortly after the release of rust 1.40.
-
 For post-v0.2 features, eventually I'd like to support tzdb, including automatic time zone shifts for DST and native leap second support. I'd also like to be able to have `5.seconds()` be able to return either a `time::Duration` _or_ `std::time::Duration`, but the compiler is currently unable to infer the return type and choose the appropriate trait to use.
