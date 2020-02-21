@@ -1,4 +1,6 @@
-The time crate is guaranteed to work on the six most recent stable releases (including the current). This ensures that if you are using a compiler from the past few months, it will compile. As of the time of writing this, the current release is 1.41. As such, the _guaranteed_ MSRV is 1.36. See below for the _actual_ current MSRV.
+The time crate is guaranteed to work on the six most recent stable releases (including the current). This ensures that if you are using a compiler from the past 30-36 weeks, it will compile.
+
+As of the time of writing this, the current release is 1.41. As such, the _guaranteed_ MSRV is 1.36. See below for the _actual_ current MSRV.
 
 Bumping the minimum supported Rust version is not considered a breaking change, and will only bump the minor version. However, an effort will be made to avoid bumping the minimum version when feasible.
 
