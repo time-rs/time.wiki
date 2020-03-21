@@ -11,19 +11,21 @@ Follows is the current order of parsing precedence, with the first row being the
 
 ## `Time`
 
-| Specifiers                  | Specifier descriptions                    | Notes                                       |
-|-----------------------------|-------------------------------------------|---------------------------------------------|
-| `%H`, `%M`, `%S`            | 24-hour clock hour, minute, second        |                                             |
-| `%I`, `%p`/`%P`, `%M`, `%S` | 12-hour clock hour, AM/PM, minute, second |                                             |
-| `%H`, `%M`                  | 24-hour clock hour, minute                | Seconds is assumed to be zero.              |
-| `%I`, `%p`/`%P`, `%M`       | 12-hour clock hour, AM/PM, minute         | Seconds is assumed to be zero.              |
-| `%H`                        | 24-hour clock hour                        | Minutes and seconds are assumed to be zero. |
-| `%I`, `%p`/`%P`             | 12-hour clock hour, AM/PM                 | Minutes and seconds are assumed to be zero. |
+| Specifiers                        | Specifier descriptions                                | Notes                                       |
+| --------------------------------- | ----------------------------------------------------- | ------------------------------------------- |
+| `%H`, `%M`, `%S`, `%N`            | 24-hour clock hour, minute, second, nanosecond        |                                             |
+| `%I`, `%p`/`%P`, `%M`, `%S`, `%N` | 12-hour clock hour, AM/PM, minute, second, nanosecond |                                             |
+| `%H`, `%M`, `%S`                  | 24-hour clock hour, minute, second                    | Nanoseconds is assumed to be zero           |
+| `%I`, `%p`/`%P`, `%M`, `%S`       | 12-hour clock hour, AM/PM, minute, second             | Nanoseconds is assumed to be zero           |
+| `%H`, `%M`                        | 24-hour clock hour, minute                            | Seconds is assumed to be zero.              |
+| `%I`, `%p`/`%P`, `%M`             | 12-hour clock hour, AM/PM, minute                     | Seconds is assumed to be zero.              |
+| `%H`                              | 24-hour clock hour                                    | Minutes and seconds are assumed to be zero. |
+| `%I`, `%p`/`%P`                   | 12-hour clock hour, AM/PM                             | Minutes and seconds are assumed to be zero. |
 
 ## `Date`
 
 | Specifiers                      | Specifier descriptions               |
-|---------------------------------|--------------------------------------|
+| ------------------------------- | ------------------------------------ |
 | `%Y`, `%m`/`%b`/`%B`, `%d`/`%e` | Year, month, day                     |
 | `%Y`, `%j`                      | Year, ordinal day                    |
 | `%G`, `%V`, `%a`/`%A`/`%w`/`%u` | (ISO) Week-based year, week, weekday |
@@ -34,9 +36,9 @@ Note that when parsing the the century and/or the last two digits of the year, t
 
 ## `UtcOffset`
 
-| Specifiers                      | Specifier descriptions                |
-|---------------------------------|---------------------------------------|
-| `%z`                            | UTC offset (sign, hours, and minutes) |
+| Specifiers | Specifier descriptions                |
+| ---------- | ------------------------------------- |
+| `%z`       | UTC offset (sign, hours, and minutes) |
 
 ## `PrimitiveDateTime`
 See `Date` and `Time`. `PrimitiveDateTime` requires both to be valid.
